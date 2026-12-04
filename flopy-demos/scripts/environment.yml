@@ -1,0 +1,15 @@
+name: flopy-demo
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - flopy
+      - numpy
+      - pandas
+      - matplotlib
+      - jupyterlab
+      - ipykernel
